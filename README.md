@@ -3,9 +3,8 @@
 | | |
 |---|---|
 | <img src="img/shelf-pred.png" width="380"> | **Gôndola.ai**<br>Visão computacional (YOLO) que transforma foto de prateleira em dado: produtos contados, rupturas e share de marca. Também construí um **Auditor de Fotos IA**: pipeline que valida 800+ fotos por dia, e só as exceções vão para um humano.
- |
-| <img src="img/marata-app-inicio.png" height="260"> | **Rota de Campo**<br>App offline e painel de gestão usados por 150+ promotores em campo: visitas, PDVs, cobertura e ponto. |
-| <img src="img/nino-dashboard.png" width="380"> | **Niino**<br>Plataforma para restaurantes (cardápio, pedidos, clientes, financeiro) com. |
+| <img src="img/marata-app-inicio.png" height="260"> | **Rota de Campo**<br> Construi o aplicativo WebApp que a equipe de operacoes internas da maratá usa nas operacoes de Bahia e Sergipe para logistica e registro de dados das métricas de vendas em PDVs durante a campanha da farinha TIA MARA. |
+| <img src="img/nino-dashboard.png" width="380"> | **Niino**<br>Plataforma SAAS para restaurantes (cardápio, pedidos, clientes, financeiro) |
 
 
 ### Stack
